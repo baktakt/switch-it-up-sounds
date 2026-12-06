@@ -3,10 +3,11 @@
 Free sounds for the pads of [Switch It Up](https://github.com/baktakt/switch-it-up),
 the beatmaking studio for the Nintendo Switch.
 
-The app reads this repository directly. Double tap a pad (or press the right
-stick in) to open the sound browser, pick a category, tap a sound to hear it
-on the pad and press **keep**. The app downloads the sound to the SD card the
-first time you try it, so everything you have used keeps working offline.
+The app reads this repository directly. Hold a finger on a pad (or press the
+right stick in) to open the sound browser, pick a kind of sound, tap a sound
+to hear it on the pad and press **keep**. The app downloads the sound to the
+SD card the first time you try it, so everything you have used keeps working
+offline.
 
 Every sound here is either **CC0** (no conditions at all) or **CC-BY 4.0**
 (free to use as long as the author is credited). The author and license of
@@ -60,6 +61,10 @@ To use another collection, put its address in a file called `sound-source.txt` i
 ```
 https://raw.githubusercontent.com/you/your-sounds/main/
 ```
+
+To check a fork before you put it on a console, build the desktop version of
+the app and run its `siu-sounds` tool. It downloads the list and the sounds
+you name exactly the way the app does, and says what is wrong when one fails.
 
 ## Adding sounds
 
