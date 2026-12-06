@@ -1,0 +1,177 @@
+switch-it-up sounds 1
+# sound<TAB>path<TAB>bytes<TAB>milliseconds<TAB>author<TAB>license. Written by tools/build_index.py.
+sound	sounds/kicks/808.wav	53782	560	EKVelika	CC0-1.0
+sound	sounds/kicks/acoustic-hard.wav	66784	695	menegass	CC0-1.0
+sound	sounds/kicks/acoustic-soft.wav	54040	562	menegass	CC0-1.0
+sound	sounds/kicks/ada.wav	9816	102	adammusic18	CC0-1.0
+sound	sounds/kicks/boom.wav	329188	1714	Snapper4298	CC0-1.0
+sound	sounds/kicks/chip.wav	20100	104	IanStarGem	CC0-1.0
+sound	sounds/kicks/elec-hollow.wav	29932	156	looppool	CC0-1.0
+sound	sounds/kicks/elec-soft.wav	26240	136	looppool	CC0-1.0
+sound	sounds/kicks/fat.wav	22336	232	cubix	CC0-1.0
+sound	sounds/kicks/gas.wav	42970	447	menegass	CC0-1.0
+sound	sounds/kicks/haus.wav	42272	220	Rodrigo The Mad	CC0-1.0
+sound	sounds/kicks/heavy.wav	25978	270	Zajo	CC0-1.0
+sound	sounds/kicks/jazz.wav	140040	729	tripjazz	CC0-1.0
+sound	sounds/kicks/klub.wav	70864	369	zgump	CC0-1.0
+sound	sounds/kicks/mehackit.wav	163152	850	hullum	CC0-1.0
+sound	sounds/kicks/pure.wav	41636	433	EKVelika	CC0-1.0
+sound	sounds/kicks/sone.wav	78556	409	soneproject	CC0-1.0
+sound	sounds/kicks/tek.wav	46172	240	DWSD	CC0-1.0
+sound	sounds/kicks/zome.wav	88312	460	Dolfeus	CC0-1.0
+sound	sounds/kicks/zum.wav	25312	132	n1ghthawk	CC0-1.0
+sound	sounds/snares/acoustic-hard.wav	42758	445	menegass	CC0-1.0
+sound	sounds/snares/acoustic-soft.wav	30264	315	menegass	CC0-1.0
+sound	sounds/snares/dolf.wav	72544	378	Dolfeus	CC0-1.0
+sound	sounds/snares/dub.wav	53444	278	Adriak909	CC0-1.0
+sound	sounds/snares/elec-filtered.wav	145566	1516	looppool	CC0-1.0
+sound	sounds/snares/elec-hi.wav	18992	197	looppool	CC0-1.0
+sound	sounds/snares/elec-lo.wav	63482	661	looppool	CC0-1.0
+sound	sounds/snares/elec-mid.wav	69704	726	looppool	CC0-1.0
+sound	sounds/snares/elec.wav	37420	389	looppool	CC0-1.0
+sound	sounds/snares/generic.wav	104776	545	hullum	CC0-1.0
+sound	sounds/snares/zome.wav	91968	479	Dolfeus	CC0-1.0
+sound	sounds/claps/snap-2.wav	33484	174	Peram	CC0-1.0
+sound	sounds/claps/snap.wav	59176	308	SoundCollectah	CC0-1.0
+sound	sounds/hats/acoustic-closed.wav	19912	207	menegass	CC0-1.0
+sound	sounds/hats/acoustic-open.wav	173266	1804	menegass	CC0-1.0
+sound	sounds/hats/acoustic-pedal.wav	26176	272	menegass	CC0-1.0
+sound	sounds/hats/bdu.wav	9418	98	bdu	CC0-1.0
+sound	sounds/hats/cab.wav	15084	157	cabled_mess	CC0-1.0
+sound	sounds/hats/cats.wav	34142	355	TheEndOfACycle	CC0-1.0
+sound	sounds/hats/dog.wav	20304	106	The Black Dog	CC0-1.0
+sound	sounds/hats/gem.wav	25388	132	IanStarGem	CC0-1.0
+sound	sounds/hats/gnu.wav	47480	247	gnuoctathorpe	CC0-1.0
+sound	sounds/hats/gump.wav	86444	450	zgump	CC0-1.0
+sound	sounds/hats/hier.wav	9970	103	Hieronimo	CC0-1.0
+sound	sounds/hats/len.wav	164620	857	lennartgreen	CC0-1.0
+sound	sounds/hats/mess.wav	27406	285	cabled_mess	CC0-1.0
+sound	sounds/hats/metal.wav	175508	914	Stereo surgeon	CC0-1.0
+sound	sounds/hats/noiz.wav	76644	399	medetix	CC0-1.0
+sound	sounds/hats/psych.wav	24410	254	PSYCHO BOOMER	CC0-1.0
+sound	sounds/hats/raw.wav	19936	207	cabled_mess	CC0-1.0
+sound	sounds/hats/sci.wav	9586	99	waveplaySFX	CC0-1.0
+sound	sounds/hats/snap.wav	32044	167	TheEndOfACycle	CC0-1.0
+sound	sounds/hats/star.wav	10562	110	IanStarGem	CC0-1.0
+sound	sounds/hats/tap.wav	16554	172	TheEndOfACycle	CC0-1.0
+sound	sounds/hats/yosh.wav	12758	132	JapanYoshiTheGamer	CC0-1.0
+sound	sounds/hats/zan.wav	19828	206	zinzan_101	CC0-1.0
+sound	sounds/hats/zap.wav	28456	148	TheEndOfACycle	CC0-1.0
+sound	sounds/hats/zild.wav	21990	229	pjcohen	CC0-1.0
+sound	sounds/cymbals/crash-hard.wav	157372	1639	menegass	CC0-1.0
+sound	sounds/cymbals/crash-soft.wav	91218	950	menegass	CC0-1.0
+sound	sounds/cymbals/elec.wav	54114	563	looppool	CC0-1.0
+sound	sounds/cymbals/ride-tri.wav	452494	4713	trivialAccapella	CC0-1.0
+sound	sounds/cymbals/ride-via.wav	485696	5059	trivialAccapella	CC0-1.0
+sound	sounds/cymbals/splash-hard.wav	249280	2596	menegass	CC0-1.0
+sound	sounds/cymbals/splash-soft.wav	178412	1858	menegass	CC0-1.0
+sound	sounds/toms/elec-fuzz.wav	71428	372	looppool	CC0-1.0
+sound	sounds/toms/hi-hard.wav	70860	738	menegass	CC0-1.0
+sound	sounds/toms/hi-soft.wav	60432	629	menegass	CC0-1.0
+sound	sounds/toms/lo-hard.wav	96066	1000	menegass	CC0-1.0
+sound	sounds/toms/lo-soft.wav	82932	863	menegass	CC0-1.0
+sound	sounds/toms/mid-hard.wav	70530	734	menegass	CC0-1.0
+sound	sounds/toms/mid-soft.wav	64570	672	menegass	CC0-1.0
+sound	sounds/percussion/bell-2.wav	1047320	5455	hullum	CC0-1.0
+sound	sounds/percussion/bell.wav	1290132	6719	AlaskaRobotics	CC0-1.0
+sound	sounds/percussion/blip.wav	22684	118	The Black Dog	CC0-1.0
+sound	sounds/percussion/cowbell.wav	33634	350	Neotone	CC0-1.0
+sound	sounds/percussion/glitch-1.wav	352700	1837	hullum	CC0-1.0
+sound	sounds/percussion/glitch-2.wav	178192	928	hullum	CC0-1.0
+sound	sounds/percussion/glitch-3.wav	209504	1091	hullum	CC0-1.0
+sound	sounds/percussion/glitch-4.wav	178196	928	hullum	CC0-1.0
+sound	sounds/percussion/glitch-5.wav	178196	928	hullum	CC0-1.0
+sound	sounds/percussion/pop.wav	8378	87	looppool	CC0-1.0
+sound	sounds/percussion/roll.wav	599246	6242	Heigh-hoo	CC0-1.0
+sound	sounds/percussion/tap-1.wav	21148	110	The Black Dog	CC0-1.0
+sound	sounds/percussion/tap-2.wav	20812	108	The Black Dog	CC0-1.0
+sound	sounds/percussion/tick.wav	3776	19	looppool	CC0-1.0
+sound	sounds/percussion/triangle.wav	21448	223	looppool	CC0-1.0
+sound	sounds/percussion/wood.wav	45944	478	looppool	CC0-1.0
+sound	sounds/bass/dnb-f.wav	167192	871	Exsomniel	CC0-1.0
+sound	sounds/bass/drop-c.wav	452956	2359	ani_music	CC0-1.0
+sound	sounds/bass/glitch-g.wav	370812	1931	hullum	CC0-1.0
+sound	sounds/bass/hard-c.wav	288044	1500	ani_music	CC0-1.0
+sound	sounds/bass/thick-c.wav	761916	3968	ani_music	CC0-1.0
+sound	sounds/bass/trance-c.wav	693452	3612	ani_music	CC0-1.0
+sound	sounds/bass/voxy-c.wav	1197108	6235	ani_music	CC0-1.0
+sound	sounds/bass/voxy-hit-c.wav	87876	457	ani_music	CC0-1.0
+sound	sounds/bass/woodsy-c.wav	624480	3252	ani_music	CC0-1.0
+sound	sounds/tones/beep.wav	10200	106	looppool	CC0-1.0
+sound	sounds/tones/bell.wav	26758	278	looppool	CC0-1.0
+sound	sounds/tones/blip-2.wav	17716	184	looppool	CC0-1.0
+sound	sounds/tones/blip.wav	15228	158	looppool	CC0-1.0
+sound	sounds/tones/blup.wav	127384	663	looppool	CC0-1.0
+sound	sounds/tones/bong.wav	33308	346	looppool	CC0-1.0
+sound	sounds/tones/chime.wav	218690	2278	looppool	CC0-1.0
+sound	sounds/tones/flip.wav	14400	75	looppool	CC0-1.0
+sound	sounds/tones/guit-e-fifths.wav	1146628	5972	Sub-d	CC0-1.0
+sound	sounds/tones/guit-e-slide.wav	415264	4325	Suva	CC0-1.0
+sound	sounds/tones/guit-em9.wav	1914684	9972	Sub-d	CC0-1.0
+sound	sounds/tones/guit-harmonics.wav	339142	3532	BStateham	CC0-1.0
+sound	sounds/tones/highkey-c4.wav	220540	1148	The Black Dog	CC0-1.0
+sound	sounds/tones/pad-1.wav	384044	2000	The Black Dog	CC0-1.0
+sound	sounds/tones/pad-2.wav	614932	3203	The Black Dog	CC0-1.0
+sound	sounds/tones/pad-3.wav	572720	2983	The Black Dog	CC0-1.0
+sound	sounds/tones/pad-4.wav	474736	2472	The Black Dog	CC0-1.0
+sound	sounds/tones/ping.wav	20422	212	looppool	CC0-1.0
+sound	sounds/tones/plip.wav	38220	199	looppool	CC0-1.0
+sound	sounds/tones/twang.wav	119912	624	looppool	CC0-1.0
+sound	sounds/tones/twip.wav	19516	101	looppool	CC0-1.0
+sound	sounds/voices/burp.wav	76200	793	anas76	CC0-1.0
+sound	sounds/voices/glitch-robot-1.wav	196480	1023	hullum	CC0-1.0
+sound	sounds/voices/glitch-robot-2.wav	178268	928	hullum	CC0-1.0
+sound	sounds/voices/robot-1.wav	178268	928	hullum	CC0-1.0
+sound	sounds/voices/robot-2.wav	196480	1023	hullum	CC0-1.0
+sound	sounds/voices/robot-3.wav	235148	1224	hullum	CC0-1.0
+sound	sounds/voices/robot-4.wav	384044	2000	hullum	CC0-1.0
+sound	sounds/voices/robot-5.wav	288044	1500	hullum	CC0-1.0
+sound	sounds/voices/robot-6.wav	475100	2474	hullum	CC0-1.0
+sound	sounds/voices/robot-7.wav	96548	503	hullum	CC0-1.0
+sound	sounds/voices/voctone.wav	708972	3692	The Black Dog	CC0-1.0
+sound	sounds/fx/backspin.wav	203804	1061	il112	CC0-1.0
+sound	sounds/fx/crow.wav	46186	481	davidworksonline	CC0-1.0
+sound	sounds/fx/dark-woosh.wav	710856	3702	EcoDTR	CC0-1.0
+sound	sounds/fx/door.wav	470272	2449	hullum	CC0-1.0
+sound	sounds/fx/hiss.wav	1536044	8000	veezay	CC0-1.0
+sound	sounds/fx/impact-1.wav	215064	1120	hullum	CC0-1.0
+sound	sounds/fx/impact-2.wav	164740	858	hullum	CC0-1.0
+sound	sounds/fx/lunar-land.wav	1419740	7394	maqsim	CC0-1.0
+sound	sounds/fx/phone-1.wav	237572	1237	hullum	CC0-1.0
+sound	sounds/fx/phone-2.wav	244388	1273	hullum	CC0-1.0
+sound	sounds/fx/phone-3.wav	352700	1837	hullum	CC0-1.0
+sound	sounds/fx/phone-4.wav	293928	1531	hullum	CC0-1.0
+sound	sounds/fx/rewind.wav	514696	2680	TasmanianPower	CC0-1.0
+sound	sounds/fx/scratch.wav	26332	274	hello_flowers	CC0-1.0
+sound	sounds/fx/soft-swoosh.wav	354948	1848	Halgrimm	CC0-1.0
+sound	sounds/fx/swash.wav	61392	320	qubodup	CC0-1.0
+sound	sounds/fx/swoosh.wav	118812	619	hullum	CC0-1.0
+sound	sounds/fx/till.wav	255956	2666	Zott820	CC0-1.0
+sound	sounds/ambient/choir.wav	301784	1572	Exsomniel	CC0-1.0
+sound	sounds/ambient/drone.wav	846464	4408	Autistic Lucario	CC0-1.0
+sound	sounds/ambient/glass-hum.wav	1920044	10000	kaligari	CC0-1.0
+sound	sounds/ambient/glass-rub.wav	604724	3149	ani_music	CC0-1.0
+sound	sounds/ambient/haunted-hum.wav	1878108	9782	kaligari	CC0-1.0
+sound	sounds/ambient/piano.wav	539900	2812	RutgerMuller	CC0-1.0
+sound	sounds/ambient/sauna.wav	1728044	9000	hullum	CC0-1.0
+sound	sounds/ambient/soft-buzz.wav	150220	782	ludvique	CC0-1.0
+sound	sounds/loops/3d-printer.wav	1528208	7959	hullum	CC0-1.0
+sound	sounds/loops/arovane-a.wav	2835364	14767	Uwe Zahn (Arovane)	CC0-1.0
+sound	sounds/loops/arovane-b.wav	2836732	14774	Uwe Zahn (Arovane)	CC0-1.0
+sound	sounds/loops/arovane-c.wav	1418168	7386	Uwe Zahn (Arovane)	CC0-1.0
+sound	sounds/loops/arovane-d.wav	2127216	11079	Uwe Zahn (Arovane)	CC0-1.0
+sound	sounds/loops/arovane-e.wav	2126032	11073	Uwe Zahn (Arovane)	CC0-1.0
+sound	sounds/loops/compus.wav	1245452	6486	godspine	CC0-1.0
+sound	sounds/loops/drone-g-97.wav	950148	4948	hullum	CC0-1.0
+sound	sounds/loops/electric.wav	475100	2474	hullum	CC0-1.0
+sound	sounds/loops/fx-bed.wav	1417896	7385	The Black Dog	CC0-1.0
+sound	sounds/loops/garzul.wav	1536044	8000	Garzul	CC0-1.0
+sound	sounds/loops/industrial.wav	169724	884	godspine	CC0-1.0
+sound	sounds/loops/mehackit-1.wav	475100	2474	hullum	CC0-1.0
+sound	sounds/loops/mehackit-2.wav	475100	2474	hullum	CC0-1.0
+sound	sounds/loops/mika.wav	1536044	8000	mika55	CC0-1.0
+sound	sounds/loops/perc-1.wav	475100	2474	hullum	CC0-1.0
+sound	sounds/loops/perc-2.wav	475100	2474	hullum	CC0-1.0
+sound	sounds/loops/safari.wav	1537020	8005	nemaavla	CC0-1.0
+sound	sounds/loops/tabla.wav	2049452	10674	lezaarth	CC0-1.0
+sound	sounds/loops/weirdo.wav	950148	4948	hullum	CC0-1.0

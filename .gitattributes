@@ -1,0 +1,4 @@
+*.wav binary
+index.txt text eol=lf
+sounds.csv text eol=lf
+CREDITS.md text eol=lf
